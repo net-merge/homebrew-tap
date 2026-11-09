@@ -11,23 +11,23 @@ class NetMerge < Formula
   # One universal macOS build serves both Apple Silicon and Intel.
   on_macos do
     on_arm do
-      url "https://github.com/net-merge/net-merge/releases/download/v0.3.6/net-merge-0.3.6-macos-universal.tar.gz"
-      sha256 "59d06c044c2085e7533c842149471447a5048e98b310054c96a62debd75ed4eb"
+      url "https://github.com/net-merge/net-merge/releases/download/v0.3.7/net-merge-0.3.7-macos-universal.tar.gz"
+      sha256 "094498da661c163677d932f40a109605314db47fba7a18fa71fc3d63ca600c40"
     end
     on_intel do
-      url "https://github.com/net-merge/net-merge/releases/download/v0.3.6/net-merge-0.3.6-macos-universal.tar.gz"
-      sha256 "59d06c044c2085e7533c842149471447a5048e98b310054c96a62debd75ed4eb"
+      url "https://github.com/net-merge/net-merge/releases/download/v0.3.7/net-merge-0.3.7-macos-universal.tar.gz"
+      sha256 "094498da661c163677d932f40a109605314db47fba7a18fa71fc3d63ca600c40"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/net-merge/net-merge/releases/download/v0.3.6/net-merge-0.3.6-linux-aarch64.tar.gz"
-      sha256 "da6591c37adc2c9e6548cb40e8b3aa3376d84f3c2d2caf926a91a03ecf0c175f"
+      url "https://github.com/net-merge/net-merge/releases/download/v0.3.7/net-merge-0.3.7-linux-aarch64.tar.gz"
+      sha256 "b0dafa703b5dceec7f8daf935cbfad849f085701ffcc9dfa2ae67a60744b5796"
     end
     on_intel do
-      url "https://github.com/net-merge/net-merge/releases/download/v0.3.6/net-merge-0.3.6-linux-x86_64.tar.gz"
-      sha256 "6cd0f248a7c78b423e19e9df2b4c44244a74fd0b55554c24e2f536d1927e5d78"
+      url "https://github.com/net-merge/net-merge/releases/download/v0.3.7/net-merge-0.3.7-linux-x86_64.tar.gz"
+      sha256 "4bba086500c6f931ce94358833ce05b14abcb5d1af76698827aee963e12d1a86"
     end
   end
 
